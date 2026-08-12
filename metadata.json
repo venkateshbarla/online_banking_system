@@ -1,0 +1,8 @@
+{
+  "name": "Nexa Online Banking System",
+  "description": "Digital banking dashboard with account balance, transactions, transfer options, and security center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
